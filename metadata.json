@@ -1,0 +1,6 @@
+{
+  "name": "MAHI AI",
+  "description": "Native Android Kotlin and Jetpack Compose AI Assistant with Firebase AI Logic, Nepali/Hindi/English support, Offline Mode, Voice Assistant, Coding Assistant, and App Launcher.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

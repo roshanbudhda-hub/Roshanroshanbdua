@@ -1,0 +1,24 @@
+{
+  "_comment": "Download your real google-services.json from Firebase Console -> Project gen-lang-client-0730954535 -> Add Android App (com.mahiai.assistant) and place it at app/google-services.json. Never commit secret keys.",
+  "project_info": {
+    "project_number": "227243376771",
+    "project_id": "gen-lang-client-0730954535",
+    "storage_bucket": "gen-lang-client-0730954535.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "REPLACE_WITH_ANDROID_APP_ID",
+        "android_client_info": {
+          "package_name": "com.mahiai.assistant"
+        }
+      },
+      "api_key": [
+        {
+          "current_key": "REPLACE_WITH_ANDROID_FIREBASE_RESTRICTED_KEY"
+        }
+      ]
+    }
+  ],
+  "configuration_version": "1"
+}
